@@ -1,0 +1,62 @@
+# Semiconductor Image Restoration Configuration
+
+project_name: "SemiconductorRestoration"
+seed: 42
+device: "cuda"  # "cuda" or "cpu"
+
+# Dataset Paths
+dataset:
+  train_path: "dataset/train"
+  val_path: "dataset/validation"
+  test_path: "dataset/test"
+  img_size: 64
+  in_channels: 1
+  out_channels: 1
+  upscale: 2
+
+# Model Parameters (SwinIR based)
+model:
+  upscale: 2
+  in_chans: 1
+  img_size: 64
+  window_size: 8
+  img_range: 1.0
+  depths: [6, 6, 6, 6, 6, 6]
+  embed_dim: 180
+  num_heads: [6, 6, 6, 6, 6, 6]
+  mlp_ratio: 2
+  upsampler: "pixelshuffle"
+  resi_connection: "1conv"
+
+# Training Parameters
+training:
+  batch_size: 2
+  num_epochs: 1
+  learning_rate: 0.0002
+  weight_decay: 0.0
+  lr_scheduler:
+    type: "CosineAnnealingLR"
+    T_max: 100
+    eta_min: 0.000001
+  early_stopping_patience: 15
+  use_amp: true
+  grad_clip: 5.0
+  save_interval: 5
+  val_interval: 1
+  resume: false
+  resume_path: ""
+
+# Loss Weights
+losses:
+  l1_weight: 1.0
+  ssim_weight: 0.1
+  perceptual_weight: 0.01
+  edge_weight: 0.05
+
+# Logging
+logging:
+  tensorboard: true
+  csv: true
+  log_dir: "outputs/logs"
+  checkpoint_dir: "weights"
+  result_dir: "outputs/results"

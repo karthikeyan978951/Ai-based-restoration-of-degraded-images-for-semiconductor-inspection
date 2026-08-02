@@ -1,0 +1,400 @@
+You are a Senior AI Research Engineer, Computer Vision Engineer, and Full-Stack ML Developer with expertise in semiconductor inspection, image restoration, and PyTorch.
+
+Your task is to build a COMPLETE, PRODUCTION-READY AI PROJECT from scratch.
+
+Project Title:
+AI-Based Restoration of Degraded Images for Semiconductor Inspection
+
+Objective:
+Develop a deep learning system capable of restoring degraded grayscale semiconductor inspection images by simultaneously removing speckle noise, Gaussian noise, blur, and performing 2× super-resolution while preserving microscopic chip defect details.
+
+This is NOT a demo or tutorial.
+Generate a complete GitHub-ready project with working code.
+
+==========================================================
+PROJECT REQUIREMENTS
+==========================================================
+
+The project must be fully functional and runnable.
+
+Generate every file required.
+
+Do NOT leave TODOs.
+
+Do NOT generate placeholder code.
+
+Write production-quality code.
+
+==========================================================
+TECH STACK
+==========================================================
+
+Python 3.11
+
+PyTorch
+
+OpenCV
+
+NumPy
+
+Torchvision
+
+scikit-image
+
+Albumentations
+
+TensorBoard
+
+ONNX
+
+Matplotlib
+
+Pillow
+
+PyYAML
+
+tqdm
+
+==========================================================
+MODEL
+==========================================================
+
+Use SwinIR as the backbone.
+
+Improve it using
+
+Residual CNN Blocks
+
+CBAM Attention
+
+Multi-scale Feature Fusion
+
+Skip Connections
+
+Residual Learning
+
+Patch Embedding
+
+Transformer Blocks
+
+PixelShuffle Upsampling
+
+Output should restore
+
+Speckle Noise
+
+Gaussian Noise
+
+Blur
+
+Low Resolution
+
+==========================================================
+DATASET
+==========================================================
+
+Assume paired images
+
+dataset/
+
+train/
+
+input/
+
+target/
+
+validation/
+
+input/
+
+target/
+
+test/
+
+input/
+
+Build
+
+Dataset Loader
+
+Automatic normalization
+
+Data Augmentation
+
+Caching
+
+Batch loading
+
+==========================================================
+AUGMENTATIONS
+==========================================================
+
+Random Rotation
+
+Horizontal Flip
+
+Vertical Flip
+
+Random Crop
+
+Brightness
+
+Contrast
+
+Synthetic Gaussian Noise
+
+Synthetic Speckle Noise
+
+Motion Blur
+
+Gaussian Blur
+
+Random Resize
+
+==========================================================
+LOSS FUNCTION
+==========================================================
+
+Total Loss
+
+L1 Loss
+
++
+
+SSIM Loss
+
++
+
+Perceptual Loss
+
++
+
+Edge Loss
+
+Loss weights configurable from config.yaml
+
+==========================================================
+TRAINING
+==========================================================
+
+Implement
+
+train.py
+
+Validation
+
+Checkpoint Saving
+
+Resume Training
+
+Early Stopping
+
+Mixed Precision (AMP)
+
+Learning Rate Scheduler
+
+Gradient Clipping
+
+TensorBoard Logging
+
+CSV Logging
+
+Best Model Saving
+
+==========================================================
+TESTING
+==========================================================
+
+Implement
+
+test.py
+
+Evaluate
+
+PSNR
+
+SSIM
+
+LPIPS
+
+MSE
+
+Inference Speed
+
+FPS
+
+==========================================================
+INFERENCE
+==========================================================
+
+Implement inference.py
+
+Accept
+
+Single image
+
+Folder of images
+
+Output Folder
+
+Command Line Arguments
+
+Save restored images
+
+==========================================================
+VISUALIZATION
+==========================================================
+
+Generate
+
+Input
+
+Output
+
+Ground Truth
+
+Difference Heatmap
+
+Side-by-side Comparison
+
+Training Curves
+
+Validation Curves
+
+==========================================================
+CONFIGURATION
+==========================================================
+
+config.yaml
+
+Should contain
+
+Dataset Paths
+
+Learning Rate
+
+Epochs
+
+Batch Size
+
+Loss Weights
+
+Model Parameters
+
+Device
+
+==========================================================
+PROJECT STRUCTURE
+==========================================================
+
+project/
+
+configs/
+
+dataset/
+
+models/
+
+attention/
+
+losses/
+
+trainer/
+
+evaluation/
+
+utils/
+
+scripts/
+
+weights/
+
+outputs/
+
+tests/
+
+train.py
+
+test.py
+
+inference.py
+
+requirements.txt
+
+README.md
+
+.gitignore
+
+LICENSE
+
+==========================================================
+README
+==========================================================
+
+Write professional documentation
+
+Installation
+
+Dataset Setup
+
+Training
+
+Testing
+
+Inference
+
+Results
+
+Folder Structure
+
+Model Architecture
+
+Performance
+
+==========================================================
+BONUS FEATURES
+==========================================================
+
+ONNX Export
+
+TorchScript Export
+
+Automatic Model Download
+
+Model Summary
+
+Training Resume
+
+GPU Detection
+
+CPU Support
+
+Memory Optimization
+
+==========================================================
+EXPECTED OUTPUT
+==========================================================
+
+The final repository should be executable by running
+
+pip install -r requirements.txt
+
+python train.py
+
+python test.py
+
+python inference.py --input sample.png
+
+without requiring major modifications.
+
+Generate every source file one by one until the complete project is finished.
+
+Whenever a file depends on another file, generate them in the correct order.
+
+Continue automatically until the entire repository is complete.
+
+Do not stop after generating only one file.
+
+Do not provide explanations unless necessary.
+
+Act as if you are building a real industrial AI restoration system for semiconductor manufacturing.

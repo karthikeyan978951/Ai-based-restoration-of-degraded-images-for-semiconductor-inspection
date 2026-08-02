@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semiconductor Image Restoration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">SR</div>
+        <div>
+          <h1>Semiconductor Restoration</h1>
+          <p>AI-powered image restoration for grayscale semiconductor imagery.</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#features">Features</a>
+        <a href="#demo">Demo</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Restoration Interface</span>
+          <h2>Restore noisy semiconductor images with a transformer-based model.</h2>
+          <p>Upload a degraded image, load a checkpoint, and preview the restored result with a modern web-style interface.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#demo">Launch demo</a>
+            <a class="button secondary" href="#about">Learn more</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-header">
+            <span>Web App Preview</span>
+          </div>
+          <div class="card-body">
+            <div class="input-group">
+              <label>Upload image</label>
+              <div class="upload-box">PNG, JPG, TIFF</div>
+            </div>
+            <div class="input-group">
+              <label>Weights path</label>
+              <div class="text-box">weights/model_best.pth</div>
+            </div>
+            <div class="input-group">
+              <label>Output directory</label>
+              <div class="text-box">outputs/streamlit</div>
+            </div>
+            <button class="button primary full-width">Restore Image</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="container features-section">
+      <h3>Key Capabilities</h3>
+      <div class="features-grid">
+        <article class="feature-card">
+          <h4>Transformer-based Restoration</h4>
+          <p>Uses an enhanced SwinIR architecture with CBAM and multiscale fusion for high-quality results.</p>
+        </article>
+        <article class="feature-card">
+          <h4>Grayscale Semiconductor Images</h4>
+          <p>Designed specifically for single-channel grayscale images common in semiconductor imaging pipelines.</p>
+        </article>
+        <article class="feature-card">
+          <h4>Easy Deployment</h4>
+          <p>Static web design plus a Python backend make it easy to turn this into a polished product page.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="demo" class="container demo-section">
+      <div class="demo-copy">
+        <h3>Try the local demo</h3>
+        <p>This page is a static prototype of the web interface. To run the actual model, launch the Streamlit app locally:</p>
+        <pre class="code-block">python -m streamlit run app.py</pre>
+      </div>
+      <div class="demo-card">
+        <h4>Project snapshot</h4>
+        <ul>
+          <li>Upload a grayscale semiconductor image</li>
+          <li>Load model weights from <code>weights/model_best.pth</code></li>
+          <li>Save restored output to <code>outputs/streamlit</code></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="container about-section">
+      <div class="about-copy">
+        <h3>About this project</h3>
+        <p>This repository contains the training, inference, and evaluation pipeline for a semiconductor image restoration model. The new frontend files give you a simple website-style landing page to present the project.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-value">13M+</span>
+          <span class="stat-label">Model parameters</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">64</span>
+          <span class="stat-label">Patch size</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">2×</span>
+          <span class="stat-label">Upscaling factor</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built for semiconductor image restoration. Open <code>index.html</code> to view the static front end.</p>
+    </div>
+  </footer>
+</body>
+</html>

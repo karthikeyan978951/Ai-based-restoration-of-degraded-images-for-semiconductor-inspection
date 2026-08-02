@@ -1,0 +1,16 @@
+torch==2.13.0
+torchvision==0.28.0
+numpy==2.4.6
+opencv-python==4.9.0.80
+albumentations==1.4.0
+scikit-image==0.26.0
+PyYAML==6.0.3
+tqdm==4.66.2
+tensorboard==2.16.2
+pandas==2.3.3
+Pillow==12.3.0
+# Optional browser UI (requires numpy < 2)
+# streamlit==1.28.0
+# Optional: install ONNX support separately if needed
+# onnx==1.15.0
+# onnxruntime==1.16.0
