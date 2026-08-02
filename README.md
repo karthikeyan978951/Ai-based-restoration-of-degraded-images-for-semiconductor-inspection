@@ -1,0 +1,2 @@
+# Ai-based-restoration-of-degraded-images-for-semiconductor-inspection
+This project presents an AI-powered image restoration system for semiconductor inspection. The objective is to restore degraded grayscale semiconductor microscope images by simultaneously removing noise and enhancing image resolution while preserving fine structural details and microscopic defects.  Semiconductor inspection images are often affecte
